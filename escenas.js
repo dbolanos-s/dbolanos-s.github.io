@@ -468,7 +468,7 @@ if (prueba.getContext('webgl2')) {
     const [T] = await Promise.all([
       import('./vendor/three.module.min.js'),
       Promise.race([
-        Promise.all([500, 600, 800].map(p => document.fonts.load(`${p} 20px "Nunito Sans"`))),
+        Promise.all([500, 600, 800].map(p => document.fonts.load(`${p} 20px "Hanken Grotesk"`))),
         new Promise(r => setTimeout(r, 2500)),
       ]).catch(() => {}),
     ]);

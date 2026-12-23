@@ -1,6 +1,5 @@
 :root {
-  /* Avenir Next Arabic es de pago: se usa si está instalada. Nunito Sans es la alternativa libre. */
-  --letra: "Avenir Next Arabic", "Avenir Next", "Nunito Sans", "Segoe UI", sans-serif;
+  --letra: "Hanken Grotesk", "Segoe UI", sans-serif;
   --tinta: #1d1233;
   --suave: #5a5070;
   --violeta: #4a22c9;
