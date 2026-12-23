@@ -1,7 +1,7 @@
 // Dos escenas 3D con datos y contenidos de los proyectos:
 // 1. #capas: una aplicación separada en interfaz, API, base de datos y análisis.
 // 2. #puntos: 3.010 casos que pasan de estar sueltos a mostrar los atrasos por mes.
-// Sin WebGL la página funciona igual: se ven los textos y las capturas.
+// Sin WebGL la página funciona igual: se ven los textos y los videos.
 
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 const limitar = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -23,30 +23,22 @@ function cuadro(ahora) {
   if (sigue) pedir();
 }
 
-function profundidad() {
-  const laminas = [...document.querySelectorAll('.lamina')];
-  const mover = () => {
-    if (quieto.matches) return;
-    laminas.forEach((l, i) => {
-      const c = l.parentElement.getBoundingClientRect();
-      const d = limitar((c.top + c.height / 2 - innerHeight / 2) / innerHeight, -1, 1);
-      l.style.setProperty('--gx', `${(d * 14).toFixed(2)}deg`);
-      l.style.setProperty('--gy', `${(d * (i % 2 ? 12 : -12)).toFixed(2)}deg`);
+// Cada video se reproduce solo mientras se ve. Si la persona lo pausa, no vuelve a empezar por su cuenta.
+function reproducirAlVer() {
+  const detenidos = new WeakSet();
+  const vigia = new IntersectionObserver(entradas => {
+    for (const { target: v, isIntersecting } of entradas) {
+      if (isIntersecting && !quieto.matches && !detenidos.has(v)) v.play().catch(() => {});
+      else if (!isIntersecting && !v.paused) { v.dataset.fuera = ''; v.pause(); }
+    }
+  }, { threshold: 0.5 });
+  for (const v of document.querySelectorAll('.demo')) {
+    v.addEventListener('pause', () => {
+      if ('fuera' in v.dataset) delete v.dataset.fuera;
+      else detenidos.add(v);
     });
-  };
-  addEventListener('scroll', mover, { passive: true });
-  mover();
-  for (const l of laminas) {
-    l.parentElement.addEventListener('pointermove', e => {
-      if (quieto.matches || e.pointerType !== 'mouse') return;
-      const c = l.parentElement.getBoundingClientRect();
-      l.style.setProperty('--py', `${((e.clientX - c.left) / c.width - 0.5) * 9}deg`);
-      l.style.setProperty('--px', `${((e.clientY - c.top) / c.height - 0.5) * -7}deg`);
-    });
-    l.parentElement.addEventListener('pointerleave', () => {
-      l.style.setProperty('--px', '0deg');
-      l.style.setProperty('--py', '0deg');
-    });
+    v.addEventListener('play', () => detenidos.delete(v));
+    vigia.observe(v);
   }
 }
 
@@ -460,7 +452,7 @@ function crearPuntos(T) {
 
 /* ---------- Arranque ---------- */
 
-profundidad();
+reproducirAlVer();
 
 const prueba = document.createElement('canvas');
 if (prueba.getContext('webgl2')) {
