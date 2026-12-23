@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Doménica Bolaños | Software developer y análisis de datos</title>
-  <meta name="description" content="Portafolio de Doménica Bolaños, software developer con enfoque en análisis de datos. Aplicaciones web, APIs, bases de datos y tableros. Guayaquil, Ecuador.">
+  <meta name="description" content="Portafolio de Doménica Bolaños, software developer y análisis de datos. Aplicaciones web, APIs, bases de datos y tableros. Guayaquil, Ecuador.">
   <link rel="canonical" href="https://dbolanos-s.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_EC">
   <meta property="og:url" content="https://dbolanos-s.github.io/">
-  <meta property="og:title" content="Doménica Bolaños, software developer con enfoque en análisis de datos">
+  <meta property="og:title" content="Doménica Bolaños, software developer y análisis de datos">
   <meta property="og:description" content="Proyectos de software y de datos, cada uno con la pregunta que resuelve.">
   <meta property="og:image" content="https://dbolanos-s.github.io/img/compartir.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -27,6 +27,7 @@
   <nav aria-label="Secciones">
     <a href="#software">Software</a>
     <a href="#datos">Datos</a>
+    <a href="#stack">Stack</a>
     <a href="#experiencia">Experiencia</a>
     <a href="#contacto">Contacto</a>
   </nav>
@@ -35,9 +36,12 @@
 <main id="contenido">
   <section class="portada" aria-labelledby="nombre">
     <div class="presentacion">
-      <h1 id="nombre">Doménica Bolaños <span>Software developer con enfoque en análisis de datos</span></h1>
-      <p class="intro">Construyo aplicaciones web completas, desde la interfaz hasta la base de datos, y convierto los datos en respuestas que ayudan a decidir.</p>
-      <p class="intro">Estudio sexto semestre de Ingeniería en Ciencias de la Computación en ESPOL. <strong>Busco una pasantía para 2027</strong>: medio tiempo durante el semestre y tiempo completo en vacaciones.</p>
+      <h1 id="nombre">Doménica Bolaños <span>Software developer y análisis de datos</span></h1>
+      <p class="intro">Desarrollo aplicaciones web, APIs y bases de datos. Analizo datos y construyo tableros.</p>
+      <ul class="datos">
+        <li>Ayudante de investigación en ESPOL</li>
+        <li>Ganadora del reto InnovAcción, primera edición de estudiantes</li>
+      </ul>
       <p class="acciones">
         <a class="boton" href="mailto:dbolanos@espol.edu.ec">Escríbeme</a>
         <a href="https://github.com/dbolanos-s">GitHub</a>
@@ -57,13 +61,13 @@
   </section>
 
   <section class="indice" aria-labelledby="titulo-indice">
-    <h2 id="titulo-indice">Las preguntas que resuelve mi trabajo</h2>
+    <h2 id="titulo-indice">Mis proyectos responden preguntas</h2>
     <div class="grupos">
       <div>
         <h3>Desarrollo de software</h3>
         <ul>
-          <li><a href="#movespol"><span>¿Voy a caber en el próximo bus?</span> <small>MoveSpol</small></a></li>
           <li><a href="#cabida"><span>¿Dónde cabe el siguiente paciente?</span> <small>Cabida</small></a></li>
+          <li><a href="#careo"><span>¿El agente dijo la verdad?</span> <small>Careo</small></a></li>
           <li><a href="#asistente"><span>¿De dónde salió esta respuesta?</span> <small>Asistente con fuentes</small></a></li>
           <li><a href="#gydeon"><span>¿En qué se me fue la plata?</span> <small>Gydeon</small></a></li>
         </ul>
@@ -73,8 +77,6 @@
         <ul>
           <li><a href="#panel"><span>¿Qué casos se van a atrasar?</span> <small>Panel de SLA</small></a></li>
           <li><a href="#indicadores"><span>¿Alguien cambió la cifra oficial?</span> <small>Indicadores de Ecuador</small></a></li>
-          <li><a href="#embudo"><span>¿En qué paso se van los compradores?</span> <small>Embudo de compra</small></a></li>
-          <li><a href="#experimento"><span>¿El anuncio de verdad funcionó?</span> <small>Prueba A/B</small></a></li>
         </ul>
       </div>
     </div>
@@ -85,43 +87,35 @@
       <h2 id="titulo-software">Desarrollo de software</h2>
       <p>Aplicaciones con interfaz, API, base de datos y pruebas.</p>
     </div>
-    <article class="proyecto" id="movespol">
-      <div class="texto">
-        <h3>¿Voy a caber en el próximo bus?</h3>
-        <p class="nombre">MoveSpol, transporte interno de ESPOL</p>
-        <p class="premio">Primer lugar del reto «Movilización inteligente», InnovAcción 2026 (i3LAB, ESPOL)</p>
-        <p><strong>El problema.</strong> Los estudiantes esperaban sin información y la universidad coordinaba los buses sin saber cuánta gente había. Medimos hasta 83 personas en la parada tras la salida de un solo bus.</p>
-        <p><strong>Lo que hice.</strong> En un equipo de cuatro, desarrollé la app del estudiante y la consola de operaciones, con mapa, alertas y un simulador que prueba el efecto de sumar un bus. También armé un equipo con ESP32 que cuenta pasajeros y envía su ubicación.</p>
-        <p><strong>El resultado.</strong> Ganamos el reto. En la encuesta, 198 de 220 personas dijeron que usarían la app. El prototipo web usa datos simulados y falta el piloto.</p>
-        <p class="tecnologias">JavaScript, Leaflet, Three.js, Firebase, ESP32, Arduino (C++)</p>
-        <p class="enlaces"><a class="boton" href="https://dbolanos-s.github.io/movespol/">Probar el prototipo</a> <a href="https://github.com/dbolanos-s/movespol">Código de MoveSpol</a></p>
-      </div>
-      <div class="muestra doble"><div class="lamina">
-        <img loading="lazy" src="img/movespol-consola.webp" width="1400" height="786" alt="Consola de operaciones de MoveSpol con el mapa de buses y una parada en alerta">
-        <img loading="lazy" class="telefono" src="img/movespol-app.webp" width="480" height="1040" alt="App del estudiante con los próximos buses y su disponibilidad">
-      </div></div>
-    </article>
     <article class="proyecto" id="cabida">
       <div class="texto">
         <h3>¿Dónde cabe el siguiente paciente?</h3>
         <p class="nombre">Cabida, citas y gestión clínica</p>
-        <p><strong>El problema.</strong> En una clínica pequeña, una cancelación deja un espacio vacío que nadie llena, y dos personas pueden reservar la misma hora a la vez.</p>
-        <p><strong>Lo que hice.</strong> Desarrollé una API por capas con tres roles de acceso y una interfaz que resalta el tiempo libre y propone qué citas adelantar. Toda la aplicación se levanta en contenedores con un solo comando.</p>
-        <p><strong>El resultado.</strong> Si llegan dos reservas simultáneas, solo una lo consigue. Pruebas unitarias, de API y de interfaz revisan cada pull request.</p>
-        <p class="tecnologias">C#, ASP.NET Core, Entity Framework Core, SQL Server, Angular, Docker, xUnit, Newman, Playwright</p>
+        <p>API y aplicación web para gestionar médicos, pacientes y citas, con tres roles de acceso.</p>
+        <p>Dos personas nunca reservan la misma hora, aunque lo intenten a la vez.</p>
+        <p class="tecnologias">C#, ASP.NET Core, SQL Server, Angular, Docker, xUnit, Playwright</p>
         <p class="enlaces"><a href="https://github.com/dbolanos-s/sistema-citas-clinica">Código de Cabida</a></p>
       </div>
       <figure class="muestra"><div class="lamina"><img loading="lazy" src="img/cabida.webp" width="1366" height="860" alt="Agenda de Cabida: citas en violeta y tiempo libre en amarillo"></div><figcaption>Personas y citas ficticias.</figcaption></figure>
+    </article>
+    <article class="proyecto" id="careo">
+      <div class="texto">
+        <h3>¿El agente dijo la verdad?</h3>
+        <p class="nombre">Careo, pruebas para agentes telefónicos con IA</p>
+        <p>Compara cada llamada con los hechos del negocio y señala la frase que los contradice.</p>
+        <p>Repite la llamada fallida en cada versión del agente. Funciona con llamadas simuladas; falta probarlo con reales.</p>
+        <p class="tecnologias">Python, FastAPI, SQLite, JavaScript, pytest, API de Callin.io</p>
+      </div>
+      <figure class="muestra"><div class="lamina"><img loading="lazy" src="img/careo.webp" width="1280" height="760" alt="Careo muestra que el agente ofreció una cita el sábado a las tres, aunque la clínica cierra a las doce"></div><figcaption>Llamada simulada y clínica ficticia.</figcaption></figure>
     </article>
     <article class="proyecto" id="asistente">
       <div class="texto">
         <h3>¿De dónde salió esta respuesta?</h3>
         <p class="nombre">Asistente de atención con fuentes</p>
-        <p><strong>El problema.</strong> Un asistente que inventa una tarifa le cuesta dinero al cliente. Este solo responde lo que puede demostrar.</p>
-        <p><strong>Lo que hice.</strong> Desarrollé una búsqueda por significado sobre los documentos de la empresa. Muestra la frase literal junto al párrafo que la respalda y, si no hay respaldo, crea un ticket para una persona.</p>
-        <p><strong>El resultado.</strong> En 27 de 30 preguntas de prueba, la sección correcta quedó entre los cinco primeros resultados. Todavía contesta pocas por sí solo; es lo que estoy mejorando.</p>
+        <p>Busca por significado en los documentos de una empresa y responde con la frase exacta y su fuente.</p>
+        <p>Si no encuentra respaldo, crea un ticket para una persona.</p>
         <p class="tecnologias">Python, FastAPI, PostgreSQL (pgvector), React, TypeScript, Docker</p>
-        <p class="enlaces"><a href="https://github.com/dbolanos-s/asistente-atencion-rag">Código del asistente</a></p>
+        <p class="enlaces"><a href="https://github.com/dbolanos-s/asistente-atencion-rag">Código de Asistente de atención con fuentes</a></p>
       </div>
       <figure class="muestra"><div class="lamina"><img loading="lazy" src="img/asistente.webp" width="1280" height="440" alt="Respuesta sobre envíos a Galápagos con la frase resaltada en el documento original"></div><figcaption>Empresa y documentos ficticios.</figcaption></figure>
     </article>
@@ -129,10 +123,9 @@
       <div class="texto">
         <h3>¿En qué se me fue la plata?</h3>
         <p class="nombre">Gydeon, copiloto de gastos en Telegram</p>
-        <p><strong>El problema.</strong> Casi nadie anota sus gastos, porque hacerlo toma más tiempo que gastar.</p>
-        <p><strong>Lo que hice.</strong> En un equipo de tres, construimos un bot que registra gastos desde un texto, una nota de voz, una foto o una factura en PDF. Avisa cuando te acercas a tu presupuesto y envía reportes con gráficos.</p>
-        <p><strong>El resultado.</strong> La IA lee, pero las cuentas las hace el código: si las líneas de una factura no suman el total, no la guarda. Ahora amplío sus pruebas y sus reportes.</p>
-        <p class="tecnologias">n8n, JavaScript, Supabase (PostgreSQL), Gemini, Groq, Telegram</p>
+        <p>Bot que registra gastos desde un texto, una nota de voz, una foto o un PDF. Hecho en un equipo de tres.</p>
+        <p>La IA lee la factura y el código comprueba que las cuentas cuadren.</p>
+        <p class="tecnologias">n8n, JavaScript, Supabase (PostgreSQL), Gemini, Groq</p>
       </div>
       <figure class="muestra angosta"><div class="lamina"><img loading="lazy" src="img/gydeon-ticket.webp" width="520" height="500" alt="Ticket de prueba con subtotal 12,00, IVA 1,80 y un total equivocado de 15,80"></div><figcaption>Ticket de prueba: debería sumar 13,80, no 15,80.</figcaption></figure>
     </article>
@@ -145,9 +138,9 @@
         <div class="rotulos" aria-hidden="true"></div>
         <div class="pasos">
           <h2 id="titulo-datos">Análisis de datos</h2>
-          <p class="paso">Así empieza un análisis: 3.010 casos sueltos. Cada punto es una solicitud atendida.</p>
-          <p class="paso">Al ordenarlos por mes aparece una forma, pero todavía no una respuesta.</p>
-          <p class="paso">Al separar los que se atrasaron se ve el problema: solo el 79,1 % cerró a tiempo, y diciembre fue el peor mes, con 72,0 %.</p>
+          <p class="paso">3.010 casos sin ordenar. Cada punto es una solicitud.</p>
+          <p class="paso">Ordenados por mes, muestran cuántos hubo.</p>
+          <p class="paso">Separados por plazo, muestran el problema: solo el 79,1 % cerró a tiempo. Diciembre fue el peor mes.</p>
           <p class="nota">En rojo, los casos atrasados; el porcentaje es lo que cerró a tiempo. Datos simulados del panel de plazos bancarios, 2026.</p>
         </div>
         <button class="pausa" type="button" hidden>Pausar animación</button>
@@ -156,63 +149,37 @@
     <article class="proyecto" id="panel">
       <div class="texto">
         <h3>¿Qué casos se van a atrasar?</h3>
-        <p class="nombre">Panel de plazos de atención (SLA) bancarios</p>
-        <p><strong>El problema.</strong> Cuando el seguimiento se hace a mano, el retraso se descubre cuando el plazo ya venció.</p>
-        <p><strong>Lo que hice.</strong> Modelé los datos en SQL Server, automaticé su carga con Python y construí el panel en Power BI. En lugar de avisar solo cuando queda poco tiempo, compara el tiempo que queda con el trabajo que falta.</p>
-        <p><strong>El resultado.</strong> Con datos simulados, avisó el 60 % de los incumplimientos; la alerta de «vence en 24 horas» avisó el 26,8 %. Cada caso explica su motivo en una frase.</p>
+        <p class="nombre">Panel de plazos bancarios (SLA)</p>
+        <p>Modelo de datos, carga automática y tablero para seguir los plazos de atención.</p>
+        <p>Con datos simulados, avisó el 60 % de los incumplimientos; la alerta de 24 horas, el 26,8 %.</p>
         <p class="tecnologias">Power BI (DAX), SQL Server, Python, ASP.NET Core</p>
-        <p class="enlaces"><a href="https://github.com/dbolanos-s/panel-sla-bancario">Código del panel</a></p>
+        <p class="enlaces"><a href="https://github.com/dbolanos-s/panel-sla-bancario">Código de Panel de plazos bancarios (SLA)</a></p>
       </div>
-      <figure class="muestra"><div class="lamina"><img loading="lazy" src="img/panel-sla.webp" width="1165" height="642" alt="Panel de Power BI con los casos en riesgo, su motivo y la carga por responsable"></div><figcaption>Casos y personas ficticios, sin relación con ningún banco.</figcaption></figure>
+      <figure class="muestra"><div class="lamina"><img loading="lazy" src="img/panel-sla.webp" width="1165" height="642" alt="Panel de Power BI con los casos en riesgo, su motivo y la carga por responsable"></div><figcaption>Casos y personas ficticios.</figcaption></figure>
     </article>
     <article class="proyecto" id="indicadores">
       <div class="texto">
         <h3>¿Alguien cambió la cifra oficial?</h3>
         <p class="nombre">Indicadores económicos de Ecuador</p>
-        <p><strong>El problema.</strong> Las cifras económicas se corrigen después de publicarse. El PIB de 2020 tuvo tres valores distintos, y quien lo copió a mano no se entera.</p>
-        <p><strong>Lo que hice.</strong> Construí un proceso que descarga los datos del Banco Mundial y del INEC, los valida y guarda cada versión. Lo que no pasa la validación queda registrado con su motivo.</p>
-        <p><strong>El resultado.</strong> Cualquier cifra se puede comprobar contra su archivo original. Repetir la carga no duplica datos y, si una fuente falla, la otra se carga igual.</p>
+        <p>Proceso que descarga, valida y guarda cada versión de los datos del Banco Mundial y del INEC.</p>
+        <p>Cada cifra se puede comprobar contra su archivo original.</p>
         <p class="tecnologias">Python, SQL, Apache Airflow, PostgreSQL, Docker, Streamlit</p>
-        <p class="enlaces"><a href="https://github.com/dbolanos-s/indicadores-macro-ecuador">Código de los indicadores</a></p>
+        <p class="enlaces"><a href="https://github.com/dbolanos-s/indicadores-macro-ecuador">Código de Indicadores económicos de Ecuador</a></p>
       </div>
       <figure class="muestra"><div class="lamina"><img loading="lazy" src="img/indicadores.webp" width="1200" height="750" alt="Gráfico con los valores del PIB de 2020 que publicó la fuente en cada fecha"></div><figcaption>Datos reales del Banco Mundial.</figcaption></figure>
     </article>
-    <article class="proyecto" id="embudo">
-      <div class="texto">
-        <h3>¿En qué paso se van los compradores?</h3>
-        <p class="nombre">Embudo de compra de Google Merchandise Store</p>
-        <p><strong>El problema.</strong> Una tienda en línea sabe cuánto vende, pero no siempre en qué paso pierde a la gente.</p>
-        <p><strong>Lo que hice.</strong> Consulté con SQL los datos públicos de Google Analytics 4 (más de 4,2 millones de eventos), los analicé en Python y publiqué un tablero web con el recorrido de compra, los dispositivos y la retención.</p>
-        <p><strong>El resultado.</strong> Compró el 7,21 % de quienes vieron un producto. La mayor pérdida, 79,52 %, ocurre antes de agregarlo al carrito. Los datos dicen dónde se van, no por qué.</p>
-        <p class="tecnologias">BigQuery, SQL, Python, Pandas, JavaScript, Chart.js</p>
-        <p class="enlaces"><a class="boton" href="https://dbolanos-s.github.io/product_ux_analysis/">Abrir el tablero</a> <a href="https://github.com/dbolanos-s/product_ux_analysis">Código del embudo</a></p>
-      </div>
-      <figure class="muestra"><div class="lamina"><img loading="lazy" src="img/ga4.webp" width="1440" height="860" alt="Tablero con el embudo de compra, desde 61.252 visitantes de productos hasta 4.419 compradores"></div><figcaption>Datos públicos de Google, de noviembre de 2020 a enero de 2021.</figcaption></figure>
-    </article>
-    <article class="proyecto" id="experimento">
-      <div class="texto">
-        <h3>¿El anuncio de verdad funcionó?</h3>
-        <p class="nombre">Evaluación de una prueba A/B</p>
-        <p><strong>El problema.</strong> Que un grupo compre más que otro puede ser casualidad. Antes de decidir hay que medir cuánta certeza hay.</p>
-        <p><strong>Lo que hice.</strong> Analicé un experimento público con 588.101 personas: revisé la calidad de los datos, apliqué pruebas de hipótesis e intervalos de confianza, y publiqué un tablero con pruebas automatizadas.</p>
-        <p><strong>El resultado.</strong> Compró el 2,55 % de quienes vieron el anuncio, frente al 1,79 % del grupo de control. La diferencia es estadísticamente significativa, aunque su efecto es pequeño, y el tablero lo aclara.</p>
-        <p class="tecnologias">Python, Pandas, SciPy, Statsmodels, GitHub Actions</p>
-        <p class="enlaces"><a class="boton" href="https://dbolanos-s.github.io/ux_ab_testing_analysis_complete/">Abrir el tablero</a> <a href="https://github.com/dbolanos-s/ux_ab_testing_analysis_complete">Código del experimento</a></p>
-      </div>
-      <figure class="muestra"><div class="lamina"><img loading="lazy" src="img/prueba-ab.webp" width="1440" height="860" alt="Tablero de la prueba A/B con la conversión de cada grupo y el intervalo de confianza"></div><figcaption>Datos públicos de un experimento de publicidad.</figcaption></figure>
-    </article>
   </section>
 
-  <section class="bloque" aria-labelledby="titulo-otros">
-    <h2 id="titulo-otros">Más proyectos</h2>
-    <ul class="otros">
-      <li><div><h3><a href="https://github.com/dbolanos-s/alertas-transacciones">Alertas de transacciones inusuales</a></h3><p class="tecnologias">Python, pytest. En desarrollo.</p></div><p>Cuatro reglas revisan montos, frecuencia, horario y lugar, y explican en una frase por qué marcaron cada transacción sintética. Detectan 75 de los 100 casos preparados. Faltan la base de datos, la API y la pantalla.</p></li>
-      <li><div><h3><a href="https://github.com/dbolanos-s/ml-denuncias-consumidor">Clasificación de denuncias de consumidores</a></h3><p class="tecnologias">Python, Pandas, Scikit-learn</p></div><p>Un modelo predice el motivo de una denuncia a partir del rubro, el mes y la comuna. Lo entrené con 33.052 denuncias reales y acertó el 85 % en los datos reservados para prueba.</p></li>
-      <li><div><h3><a href="https://github.com/dbolanos-s/net-zero-green-corridors">Net Zero Green Corridors</a></h3><p class="tecnologias">JavaScript, Google Earth Engine</p></div><p>Un mapa interactivo cruza contaminación, luces nocturnas, vegetación y temperatura, vistas desde satélite, para comparar corredores logísticos. Muestra series de tiempo y exporta los datos.</p></li>
-      <li><div><h3><a href="https://github.com/dbolanos-s/proyectoLP">Analizador de código PHP</a></h3><p class="tecnologias">Python, PLY, Streamlit</p></div><p>Revisa código PHP en tres fases y señala las líneas con error. En un equipo de tres, escribí las reglas que detectan variables usadas sin definir y constantes redefinidas.</p></li>
-      <li><div><h3><a href="https://github.com/dbolanos-s/Proyecto-Estructura-de-Datos-Grupo-04">EcoTrack</a></h3><p class="tecnologias">Java, Swing</p></div><p>Aplicación de escritorio para registrar residuos y priorizar su recolección. En un equipo de tres, implementamos desde cero las listas, pilas, colas de prioridad y árboles que usa.</p></li>
-      <li><div><h3><a href="https://github.com/dbolanos-s/Juego-Interactivo-aplicando-Matem-ticas-Discretas">Juego de matemáticas discretas</a></h3><p class="tecnologias">Python, NetworkX</p></div><p>Las facultades son nodos de un grafo y el jugador resuelve retos lógicos para recorrerlas. Calcula rutas óptimas con árboles de expansión mínima y ciclos de Hamilton.</p></li>
-    </ul>
+  <section class="bloque" id="stack" aria-labelledby="titulo-stack">
+    <h2 id="titulo-stack">Stack</h2>
+    <dl class="herramientas">
+      <div><dt>Lenguajes</dt><dd>C#, Python, JavaScript, TypeScript, SQL, Java</dd></div>
+      <div><dt>Backend</dt><dd>ASP.NET Core, Entity Framework Core, FastAPI, Django REST Framework</dd></div>
+      <div><dt>Frontend</dt><dd>Angular, React, HTML, CSS</dd></div>
+      <div><dt>Bases de datos</dt><dd>SQL Server, PostgreSQL, MySQL, Firebase, BigQuery</dd></div>
+      <div><dt>Datos</dt><dd>Power BI (DAX), Pandas, NumPy, Scikit-learn, Airflow</dd></div>
+      <div><dt>Pruebas y entrega</dt><dd>Git, Docker, GitHub Actions, xUnit, pytest, Playwright, Postman</dd></div>
+    </dl>
   </section>
 
   <section class="bloque" id="experiencia" aria-labelledby="titulo-experiencia">
@@ -221,36 +188,30 @@
       <div>
         <h3>Ayudante de investigación, FIEC, ESPOL</h3>
         <p class="fecha">Desde abril de 2026</p>
-        <p>Los sensores agrícolas pierden datos. Desarrollé en Python un proceso que compara ocho formas de reconstruirlos en 100 condiciones reproducibles, y corregí una fuga de información en el código anterior.</p>
-        <p>La interpolación lineal tuvo el menor error en humedad del suelo (2,93 %), por encima de modelos más complejos. Soy coautora del artículo, que está en redacción. <a href="https://dbolanos-s.github.io/Dashboard-de-Evaluaci-n-de-Imputaci-n-en-IoT-Agr-cola/">Abrir el tablero de la ayudantía</a></p>
+        <p>Comparo en Python ocho formas de reconstruir los datos que pierden los sensores agrícolas. Soy coautora del artículo, en redacción.</p>
+        <h3>Ganadora del reto InnovAcción</h3>
+        <p class="fecha">2026, primera edición de estudiantes, i3LAB, ESPOL</p>
+        <p>Primer lugar en «Movilización inteligente», en un equipo de cuatro, con <a href="https://dbolanos-s.github.io/movespol/">MoveSpol</a>.</p>
       </div>
       <div>
         <h3>Ingeniería en Ciencias de la Computación, ESPOL</h3>
         <p class="fecha">De octubre de 2023 a enero de 2028 (prevista)</p>
-        <p>Español nativo e inglés B1.</p>
         <h3>Certificaciones</h3>
         <ul>
           <li>IBM Data Analyst, diciembre de 2026</li>
           <li>Google Data Analytics, noviembre de 2026</li>
           <li>Power BI: Análisis de DAX, abril de 2026</li>
-          <li>AWS Educate: Machine Learning Foundations e Introduction to Generative AI, abril de 2026</li>
+          <li>AWS Educate: Machine Learning y Generative AI, abril de 2026</li>
         </ul>
+        <h3>Idiomas</h3>
+        <p>Español nativo e inglés B1.</p>
       </div>
     </div>
-    <h3 id="herramientas">Con qué trabajo</h3>
-    <dl class="herramientas">
-      <div><dt>Lenguajes</dt><dd>C#, Python, JavaScript, TypeScript, SQL, Java</dd></div>
-      <div><dt>APIs</dt><dd>ASP.NET Core, Entity Framework Core, FastAPI, Django REST Framework</dd></div>
-      <div><dt>Interfaces</dt><dd>Angular, React, HTML, CSS, Leaflet</dd></div>
-      <div><dt>Bases de datos</dt><dd>SQL Server, PostgreSQL, MySQL, Firebase, BigQuery</dd></div>
-      <div><dt>Análisis de datos</dt><dd>Power BI (DAX), Pandas, NumPy, Scikit-learn, Airflow</dd></div>
-      <div><dt>Calidad y entrega</dt><dd>Git, Docker, GitHub Actions, xUnit, Playwright, Postman, pytest</dd></div>
-    </dl>
   </section>
 </main>
 
 <footer id="contacto">
-  <h2>¿Tienes una pregunta por resolver?</h2>
+  <h2>Hablemos</h2>
   <p>Escríbeme a <a href="mailto:dbolanos@espol.edu.ec">dbolanos@espol.edu.ec</a></p>
   <p class="pie"><span>Doménica Bolaños, Guayaquil, 2026</span> <a href="https://github.com/dbolanos-s">GitHub</a> <a href="https://www.linkedin.com/in/dbolanos-s">LinkedIn</a></p>
 </footer>
